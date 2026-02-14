@@ -2,23 +2,38 @@
 <h1 align="center">
     🔭 Astro Code Survey
     <br>
+    <sub>The Open-Source Computational Astrophysics Toolkit Directory</sub>
 </h1>
 
 <p align="center">
-    <strong>A curated, ranked survey of 59 open-source astronomy & astrophysics codes</strong>
+    <strong>59 hand-picked, ranked open-source codes powering modern astronomy & astrophysics research — from CMB solvers and N-body integrators to gravitational-wave pipelines and exoplanet transit fitters.</strong>
 </p>
 
 <p align="center">
-    <a href="https://mudassar.github.io/astro-code-survey" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%8C%8C-Live_Site-7c8aff?style=flat-square" alt="Live Site"></a>
+    <a href="https://mudassar-a.github.io/astro-code-survey" target="_blank"><img src="https://img.shields.io/badge/%F0%9F%8C%8C-Live_Site-7c8aff?style=flat-square" alt="Live Site"></a>
     <a href="#contents"><img src="https://img.shields.io/badge/Projects-59-56d1e0?style=flat-square" alt="Projects"></a>
     <a href="#contents"><img src="https://img.shields.io/badge/Categories-13-a78bfa?style=flat-square" alt="Categories"></a>
     <a href="https://creativecommons.org/licenses/by-sa/4.0/"><img src="https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey?style=flat-square" alt="License"></a>
 </p>
 
 <p align="center">
-    From stellar evolution codes to gravitational-wave pipelines —<br>
-    the most comprehensive open survey of computational astrophysics software.
+    <em>From stellar evolution codes to gravitational-wave pipelines —<br>
+    the most comprehensive open survey of computational astrophysics software on GitHub.</em>
 </p>
+
+---
+
+## Why This List?
+
+Computational tools are the backbone of modern astrophysics, yet discovering the right code for a specific problem often means digging through scattered documentation, old ADS references, and word-of-mouth recommendations. **Astro Code Survey** solves that by providing:
+
+- **🗂️ Organized by sub-field** — 13 categories reflecting how astronomers actually think about their work (cosmology, exoplanets, gravitational waves, etc.)
+- **⭐ Ranked by community adoption** — projects sorted by GitHub stars within each category so you can quickly identify the most battle-tested tools
+- **📝 One-paragraph descriptions** — concise, expert-written summaries explaining what each code does, who uses it, and where it fits in the research pipeline
+- **🌐 Interactive website** — a searchable, filterable companion site at [**astro-code-survey**](https://mudassar-a.github.io/astro-code-survey) for easy browsing
+- **🔓 Fully open-source** — everything is CC BY-SA 4.0 and contributions are welcome via pull request
+
+Whether you're a PhD student setting up your first simulation, a postdoc evaluating pipeline alternatives, or a data scientist exploring astro-informatics — this list is for you.
 
 ---
 
